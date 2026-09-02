@@ -1,15 +1,15 @@
 You have to add this in .env file
 
 
-MONGO_URI = "mongodb+srv://rajadityaisc2212_db_user:aadii2212@cluster0.s8hf12u.mongodb.net/"
+MONGO_URI = "mongo db link/"
 
-UPSTASH_REDIS_URL=rediss://default:gQAAAAAAAR6XAAIncDI3MTZkNzRlY2ZmNjM0ZDdmYjU3MzUxZDI2OWJmNDdiNXAyNzMzNjc@lucky-pony-73367.upstash.io:63798456
+UPSTASH_REDIS_URL=rediss://default:gQAAAAAAAR6XAAIncDI3MTZxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ACCESS_TOKEN_SECRET=access_token_secret_key
 REFRESH_TOKEN_SECRET=refresh_token_secret_key
 
-CLOUDINARY_CLOUD_NAME = dag4xckhy5245
-CLOUDINARY_API_KEY = 7572547175186845628896
-CLOUDINARY_API_SECRET = nO8Zs_GQnUh6PXG____rur1s5H2yxCQ
+CLOUDINARY_CLOUD_NAME = XXXXXXXXXXXXXXXXXXXXXXXXXX
+CLOUDINARY_API_KEY = 7XXXXXXXXXXXXXXXXXXXX
+CLOUDINARY_API_SECRET = nOXXXXXXXXXXXXXXXXXXXXXXXX
 
 STRIPE_SECRET_KEY=your_stripe_secret_key
 CLIENT_URL=http://localhost:5173
@@ -62,18 +62,7 @@ cd vite-project
 npm run dev       
 
 ------------------------------------------------------------------------------------------------------------------------
-if you not get try this code..............
 
-
-
-cd backend
-npm install
-npm run dev
-npm start
-
-cd frontend
-cd vite-project
-npm install
 npm run dev
 npm run build
 npm run lint
