@@ -14,30 +14,7 @@ CLOUDINARY_API_SECRET = nOXXXXXXXXXXXXXXXXXXXXXXXX
 STRIPE_SECRET_KEY=your_stripe_secret_key
 CLIENT_URL=http://localhost:5173
 NODE_ENV=development
-----------------------------------------------------------------------------------------------------------------------------------------------------------
-this libraries u have to install for both backend and frontend
-
-npm install -D tailwindcss postcss autoprefixer  
-npm install -D tailwindcss@3.4.3 postcss autoprefixer 
-npx shadcn@latest add [component]         
-npm install tailwindcss @tailwindcss/postcss postcss  
-npx tailwindcss init -p         
-npx shadcn@latest init                                                       
-npx shadcn-ui@latest init   
-npx shadcn@latest add [components.json]   
-npx shadcn ui@latest add button                                              
-npm i tailwindcss-animate    
-npx tailwindcss init p    
-
-cd backend && npm install     
- cd ../frontend && npm install    
-
-npm install express mongoose nodemon bcryptjs cors dotenv jsonwebtoken cookie-parser                                                                                          
- npm init  
-npm install validator                                                        
-  npm i express dotenv mongoose jsonwebtoken stripe cloudinary cookie-parser bcryptjs ioredis     
-
---------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------
 this is for frontend
 
 npm create vite@latest 
