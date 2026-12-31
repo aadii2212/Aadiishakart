@@ -55,7 +55,7 @@ const orderSchema = new mongoose.Schema(
 
 orderSchema.index(
 	{ stripeSessionId: 1 },
-	{ unique: true, partialFilterExpression: { stripeSessionId: { $exists: true, $ne: null } } }
+	{ unique: true, partialFilterExpression: { stripeSessionId: { $type: "string" } } }
 );
 
 const Order = mongoose.model("Order", orderSchema);

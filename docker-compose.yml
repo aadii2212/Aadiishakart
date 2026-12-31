@@ -1,0 +1,28 @@
+services:
+  app:                  # your website
+    build: .            # build it using your Dockerfile
+    ports:
+      - "5000:5000"     # open it at localhost:5000
+    env_file: .env      # read your existing .env file
+    environment:        # use the two databases below
+      MONGO_URI: "mongodb+srv://rajadityaisc2212_db_user:aadii2212@cluster0.s8hf12u.mongodb.net/"
+      UPSTASH_REDIS_URL: redis://redis:6379
+      CLIENT_URL: http://localhost:5000
+     
+    depends_on:
+      - mongo
+      - redis
+    restart: unless-stopped
+
+  mongo:                # the database
+    image: mongo:8
+    volumes:
+      - mongo_data:/data/db   # keeps your data saved
+    restart: unless-stopped
+
+  redis:                # stores login tokens
+    image: redis:8-alpine
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
